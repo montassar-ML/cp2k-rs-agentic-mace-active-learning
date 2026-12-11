@@ -311,8 +311,4 @@ CP2K-rs, CP2K, MACE, ASE and PyTorch.
 - ASE: https://ase-lib.org/
 - PyTorch: https://pytorch.org/
 
-## Author
 
-Montassar T. Bouzidi
-
-Independent computational software and workflow evaluation.
