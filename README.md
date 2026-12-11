@@ -279,26 +279,7 @@ launching additional DFT calculations:
     cd 07_agentic_workflow/diagnostic_replay
     python3 agentic_replay.py
 
-## Limitations
 
-- Small molecular and catalytic test systems.
-- No systematic DFT convergence study.
-- Unrelaxed hydrogen adsorption configurations.
-- Limited validation of pretrained MACE accuracy.
-- Single acquisition-and-labelling cycle without retraining.
-- Rule-based historical replay, rather than autonomous
-  live computational recovery.
-- Unconfirmed root cause of the periodic numerical issue.
-
-## Research perspective
-
-The results motivate future research into mechanism-aware,
-falsification-driven agentic workflows that combine DFT,
-machine learning potentials, active learning and automated
-scientific validation.
-
-The present project establishes technical feasibility,
-not general predictive superiority or scientific novelty.
 
 ## Acknowledgments
 
