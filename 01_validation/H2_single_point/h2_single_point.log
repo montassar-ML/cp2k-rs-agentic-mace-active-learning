@@ -1,0 +1,37 @@
+============================================================
+H2 SINGLE-POINT DFT CALCULATION
+============================================================
+
+Software versions:
+{'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+
+Initial geometry:
+Atoms(symbols='H2', pbc=False, cell=[12.0, 12.0, 12.737166])
+
+Atomic coordinates (Angstrom):
+[[6.       6.       6.737166]
+ [6.       6.       6.      ]]
+
+Simulation cell (Angstrom):
+[[12.        0.        0.      ]
+ [ 0.       12.        0.      ]
+ [ 0.        0.       12.737166]]
+
+H-H bond distance (Angstrom):
+0.7371660000000002
+
+Starting DFT calculation...
+
+============================================================
+CALCULATION RESULTS
+============================================================
+Total energy: -31.7261477523 eV
+
+Atomic forces (eV/Angstrom):
+[[ 1.23864944e-10  1.23884298e-10  5.09853171e-01]
+ [ 1.17223611e-10  1.17207824e-10 -5.09853171e-01]]
+
+Maximum force: 0.50985317 eV/Angstrom
+Elapsed time: 9.47 seconds
+
+CALCULATION COMPLETED SUCCESSFULLY

@@ -1,0 +1,46 @@
+Software: {'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+MPI ranks: 16
+
+========== A0 ==========
+Energy: -52324.105502613049 eV
+Fmax: 0.39664951 eV/A
+Time: 16.31 s
+
+========== A1 ==========
+Energy: -52324.114448814871 eV
+Fmax: 0.39497180 eV/A
+Time: 19.33 s
+
+========== B0 ==========
+Energy: -52324.105502613325 eV
+Fmax: 0.39664951 eV/A
+Time: 16.26 s
+
+========== B1 ==========
+Energy: -52320.412260463272 eV
+Fmax: 3.45842045 eV/A
+Time: 19.55 s
+
+========== C0 ==========
+Energy: -52324.105475134136 eV
+Fmax: 0.39693630 eV/A
+Time: 15.24 s
+
+========== C1 ==========
+Energy: -52324.114992312010 eV
+Fmax: 0.36659884 eV/A
+Time: 9.94 s
+
+============================================================
+FINAL DIAGNOSTIC COMPARISON
+============================================================
+Linear force prediction: -0.0099295992 eV
+
+A: Fresh calculations: -0.0089462018 eV
+B: Reused calculator:  3.6932421501 eV
+C: Shifted geometry:   -0.0095171779 eV
+
+A0-B0 difference: 2.7648638934e-10 eV
+A1-B1 difference: -3.7021883516e+00 eV
+
+DIAGNOSTIC TESTS COMPLETED

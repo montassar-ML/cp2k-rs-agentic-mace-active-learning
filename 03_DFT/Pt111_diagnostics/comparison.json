@@ -1,0 +1,7 @@
+{
+    "mpi_ranks": 16,
+    "linear_force_prediction_eV": -0.009929599163050296,
+    "fresh_delta_E_eV": -0.008946201822254807,
+    "reused_delta_E_eV": 3.6932421500532655,
+    "shifted_delta_E_eV": -0.00951717787393136
+}

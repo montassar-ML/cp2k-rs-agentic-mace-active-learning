@@ -1,0 +1,45 @@
+============================================================
+Pt(111) SINGLE-POINT DFT
+============================================================
+
+Software versions: {'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+<HOME>/projects/cp2k_rs_HER_pilot/.venv/lib/python3.12/site-packages/ase/io/extxyz.py:335: UserWarning: Skipping unhashable information adsorbate_info
+  warnings.warn('Skipping unhashable information {}'.format(key))
+
+Structure: Atoms(symbols='Pt16', pbc=True, cell=[5.5437171645025325, 4.800999895855028, 26.789639165670003], tags=...)
+Number of atoms: 16
+
+Cell vectors (Angstrom):
+[[ 5.54371716  0.          0.        ]
+ [ 0.          4.8009999   0.        ]
+ [ 0.          0.         26.78963917]]
+
+Atomic positions:
+[[ 0.          0.         10.        ]
+ [ 2.77185858  0.         10.        ]
+ [ 1.38592929  2.40049995 10.        ]
+ [ 4.15778787  2.40049995 10.        ]
+ [ 1.38592929  0.80016665 12.26321306]
+ [ 4.15778787  0.80016665 12.26321306]
+ [ 0.          3.2006666  12.26321306]
+ [ 2.77185858  3.2006666  12.26321306]
+ [ 0.          1.6003333  14.52642611]
+ [ 2.77185858  1.6003333  14.52642611]
+ [ 1.38592929  4.00083325 14.52642611]
+ [ 4.15778787  4.00083325 14.52642611]
+ [ 0.          0.         16.78963917]
+ [ 2.77185858  0.         16.78963917]
+ [ 1.38592929  2.40049995 16.78963917]
+ [ 4.15778787  2.40049995 16.78963917]]
+
+Starting periodic DFT...
+
+============================================================
+CALCULATION RESULTS
+============================================================
+Total energy: -52324.1055026036 eV
+Energy per atom: -3270.2565939127 eV
+Maximum force: 0.39664954 eV/A
+Elapsed time: 27.45 seconds
+
+CALCULATION COMPLETED SUCCESSFULLY

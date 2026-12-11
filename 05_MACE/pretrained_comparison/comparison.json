@@ -1,0 +1,54 @@
+[
+    {
+        "site": "FCC",
+        "DFT_energy_eV": -52340.4362319042,
+        "MACE_energy_eV": -95.32106839569792,
+        "force_MAE_eV_per_A": 0.048197570006617334,
+        "force_RMSE_eV_per_A": 0.07451116520477952,
+        "H_force_error_eV_per_A": 0.06928715892853209,
+        "DFT_time_seconds": 52.90900684893131,
+        "MACE_inference_seconds": 0.23948831856250763,
+        "DFT_relative_energy_eV": 0.0,
+        "MACE_relative_energy_eV": 0.0,
+        "relative_energy_error_eV": 0.0
+    },
+    {
+        "site": "Top",
+        "DFT_energy_eV": -52340.397579687655,
+        "MACE_energy_eV": -95.08870906635391,
+        "force_MAE_eV_per_A": 0.05257049774444388,
+        "force_RMSE_eV_per_A": 0.07976212112376724,
+        "H_force_error_eV_per_A": 0.08672972345821323,
+        "DFT_time_seconds": 49.54712883196771,
+        "MACE_inference_seconds": 0.5407653544098139,
+        "DFT_relative_energy_eV": 0.0386522165426868,
+        "MACE_relative_energy_eV": 0.23235932934400694,
+        "relative_energy_error_eV": 0.19370711280132014
+    },
+    {
+        "site": "HCP",
+        "DFT_energy_eV": -52340.390567614464,
+        "MACE_energy_eV": -95.27379494594558,
+        "force_MAE_eV_per_A": 0.04564836250091586,
+        "force_RMSE_eV_per_A": 0.07099225861405589,
+        "H_force_error_eV_per_A": 0.035396140516108385,
+        "DFT_time_seconds": 38.03126471862197,
+        "MACE_inference_seconds": 0.021568523719906807,
+        "DFT_relative_energy_eV": 0.04566428973339498,
+        "MACE_relative_energy_eV": 0.04727344975233905,
+        "relative_energy_error_eV": 0.001609160018944067
+    },
+    {
+        "site": "Bridge",
+        "DFT_energy_eV": -52340.33690423145,
+        "MACE_energy_eV": -95.18602317907852,
+        "force_MAE_eV_per_A": 0.04861700807483235,
+        "force_RMSE_eV_per_A": 0.07758585060091806,
+        "H_force_error_eV_per_A": 0.036345027928717265,
+        "DFT_time_seconds": 53.00133253261447,
+        "MACE_inference_seconds": 0.4832763858139515,
+        "DFT_relative_energy_eV": 0.09932767274585785,
+        "MACE_relative_energy_eV": 0.13504521661940316,
+        "relative_energy_error_eV": 0.03571754387354531
+    }
+]

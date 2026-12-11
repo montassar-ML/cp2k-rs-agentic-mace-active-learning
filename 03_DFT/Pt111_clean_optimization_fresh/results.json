@@ -1,0 +1,22 @@
+{
+    "system": "Pt111",
+    "mpi_ranks": 16,
+    "fresh_environment": true,
+    "initial_energy_eV": -52324.10550261341,
+    "final_energy_eV": -52324.16443300438,
+    "relaxation_energy_eV": -0.058930390965542756,
+    "final_mobile_fmax_eV_per_A": 0.028461576687794636,
+    "fixed_displacement_A": 0.0,
+    "geometry_converged": true,
+    "optimization_steps": 7,
+    "dft_evaluations": 8,
+    "elapsed_seconds": 146.90503011271358,
+    "versions": {
+        "cp2k_rs": "2026.2.0",
+        "worker": "2026.2.0+7e6c65c0",
+        "worker_variant": "v4",
+        "cp2k": "2026.2",
+        "cp2k_ref": "support/v2026.2",
+        "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+    }
+}

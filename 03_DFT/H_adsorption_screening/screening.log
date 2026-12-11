@@ -1,0 +1,70 @@
+============================================================
+AUTOMATED Pt(111) HYDROGEN ADSORPTION
+============================================================
+Run directory: <HOME>/projects/cp2k_rs_HER_pilot/03_DFT/H_adsorption_screening/run_20261210_180537
+Software: {'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+MPI ranks per calculation: 16
+H2 reference energy: -31.729656736966547
+Previous Pt reference: -52324.16443300438
+
+Pt111_UKS_reference
+Energy: -52324.1644330048 eV
+SCF converged: True
+Time: 33.43 s
+
+UKS-RKS clean slab energy difference: -4.2928149923682213e-10 eV
+
+Preparing Top site
+H coordinates: [ 0.          0.         18.52710883]
+Nearest Pt-H distance: 1.6500240548267082
+
+Top
+Energy: -52340.3975796877 eV
+SCF converged: True
+Time: 49.55 s
+Adsorption energy: -0.36831831 eV
+
+Preparing Bridge site
+H coordinates: [ 1.38592929  0.         18.12710883]
+Nearest Pt-H distance: 1.8663815086628173
+
+Bridge
+Energy: -52340.3369042315 eV
+SCF converged: True
+Time: 53.00 s
+Adsorption energy: -0.30764286 eV
+
+Preparing FCC site
+H coordinates: [ 1.38592929  0.80016665 17.87710883]
+Nearest Pt-H distance: 1.8795296022255321
+
+FCC
+Energy: -52340.4362319042 eV
+SCF converged: True
+Time: 52.91 s
+Adsorption energy: -0.40697053 eV
+
+Preparing HCP site
+H coordinates: [ 2.77185858  1.6003333  17.87710883]
+Nearest Pt-H distance: 1.8833515232361804
+
+HCP
+Energy: -52340.3905676145 eV
+SCF converged: True
+Time: 38.03 s
+Adsorption energy: -0.36130624 eV
+
+============================================================
+HYDROGEN ADSORPTION SCREENING RESULTS
+============================================================
+Pt reference: -52324.1644330048 eV
+H2 reference: -31.7296567370 eV
+1. FCC      Delta E_H = -0.40697053 eV
+2. Top      Delta E_H = -0.36831831 eV
+3. HCP      Delta E_H = -0.36130624 eV
+4. Bridge   Delta E_H = -0.30764286 eV
+
+Successful candidates: 4/4
+Results directory: <HOME>/projects/cp2k_rs_HER_pilot/03_DFT/H_adsorption_screening/run_20261210_180537
+
+SCREENING COMPLETED SUCCESSFULLY

@@ -1,0 +1,30 @@
+# Python environments
+.venv/
+.venv_mace/
+venv/
+__pycache__/
+*.pyc
+
+# CP2K worker and model caches
+.worker_cache/
+.cache/
+
+# CP2K restart files
+*-RESTART*
+*.wfn
+*.kp
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store
+
+# Excluded computational campaign
+03_DFT/H_adsorption_optimization/

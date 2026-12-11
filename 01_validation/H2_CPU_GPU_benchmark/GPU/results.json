@@ -1,0 +1,29 @@
+{
+    "backend": "cuda12",
+    "versions": {
+        "cp2k_rs": "2026.2.0",
+        "worker": "2026.2.0+7e6c65c0",
+        "worker_variant": "cuda",
+        "cp2k": "2026.2",
+        "cp2k_ref": "support/v2026.2",
+        "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+    },
+    "mpi_ranks": 4,
+    "energy_eV": -31.729654931298857,
+    "forces_eV_per_A": [
+        [
+            1.1064863105101904e-10,
+            1.1068208877812702e-10,
+            -0.0009254546234819553
+        ],
+        [
+            1.03642296920453e-10,
+            1.0360486260356237e-10,
+            0.0009254546684488649
+        ]
+    ],
+    "maximum_force_eV_per_A": 0.0009254546684488765,
+    "elapsed_seconds": 9.501316225156188,
+    "bond_distance_A": 0.7511581600000001,
+    "visible_gpus": "0"
+}

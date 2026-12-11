@@ -1,0 +1,26 @@
+{
+    "system": "H2",
+    "functional": "PBE",
+    "basis_set": "DZVP-MOLOPT-GTH",
+    "potential": "GTH-PBE-q1",
+    "cutoff_Ry": 600.0,
+    "rel_cutoff_Ry": 60.0,
+    "mpi_ranks": 16,
+    "energy_eV": -31.729656736966547,
+    "half_H2_energy_eV": -15.864828368483273,
+    "bond_distance_A": 0.7511581600000001,
+    "maximum_force_eV_per_A": 0.0009020851326780445,
+    "geometry_converged": true,
+    "optimization_steps": 0,
+    "elapsed_seconds": 5.853218667209148,
+    "versions": {
+        "cp2k_rs": "2026.2.0",
+        "worker": "2026.2.0+7e6c65c0",
+        "worker_variant": "v4",
+        "cp2k": "2026.2",
+        "cp2k_ref": "support/v2026.2",
+        "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+    }
+}
+
+H2 REFERENCE COMPLETED SUCCESSFULLY

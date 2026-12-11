@@ -1,0 +1,42 @@
+{
+    "selected_candidate": "Top_dz-0.10",
+    "acquisition_score_eV_per_A": 0.8540193519198397,
+    "DFT_energy_eV": -52340.45861278395,
+    "DFT_hydrogen_force_eV_per_A": [
+        -1.606220935141622e-07,
+        0.001379447487187348,
+        0.23329258313330575
+    ],
+    "SCF_converged": true,
+    "model_comparison": {
+        "MACE_MPA_0": {
+            "force_MAE_eV_per_A": 0.05058104862508881,
+            "force_RMSE_eV_per_A": 0.07700105896126486,
+            "hydrogen_force_error_eV_per_A": 0.02222600979101422,
+            "hydrogen_force_vector_eV_per_A": [
+                1.358195840061964e-08,
+                -0.0041707653047389805,
+                0.2117707186888797
+            ]
+        },
+        "MACE_MP_0": {
+            "force_MAE_eV_per_A": 0.07467805860184386,
+            "force_RMSE_eV_per_A": 0.18033108205256823,
+            "hydrogen_force_error_eV_per_A": 0.8324745682080398,
+            "hydrogen_force_vector_eV_per_A": [
+                2.2583837862018112e-07,
+                0.002132234755707577,
+                1.065766810977232
+            ]
+        }
+    },
+    "lowest_hydrogen_force_error_model": "MACE_MPA_0",
+    "initial_dataset_size": 4,
+    "new_DFT_labels": 1,
+    "updated_dataset_size": 5,
+    "model_retraining": false,
+    "geometry_optimization": false,
+    "mpi_ranks": 16,
+    "elapsed_seconds": 42.78855743072927,
+    "acquisition_labelling_successful": true
+}

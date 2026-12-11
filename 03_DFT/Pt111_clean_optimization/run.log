@@ -1,0 +1,11 @@
+============================================================
+Pt(111) SURFACE GEOMETRY OPTIMIZATION
+============================================================
+Software versions: {'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+
+Layer heights: [10.      12.26321 14.52643 16.78964]
+Fixed atoms: [0, 1, 2, 3, 4, 5, 6, 7]
+Mobile atoms: [8, 9, 10, 11, 12, 13, 14, 15]
+
+Initial energy: -52324.10550261342
+Initial mobile Fmax: 0.39664869645819234

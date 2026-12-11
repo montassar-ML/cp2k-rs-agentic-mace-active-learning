@@ -1,0 +1,17 @@
+============================================================
+H2 CPU-GPU BENCHMARK
+============================================================
+Requested backend: cpu
+Software versions: {'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+H-H distance: 0.7511581600000001
+Starting DFT calculation...
+
+========== RESULTS ==========
+Energy: -31.729654931299 eV
+Forces:
+[[ 1.10582044e-10  1.10555481e-10 -9.25454623e-04]
+ [ 1.03706256e-10  1.03706513e-10  9.25454669e-04]]
+Fmax: 0.0009254547 eV/A
+Elapsed: 9.450 seconds
+
+CALCULATION COMPLETED SUCCESSFULLY

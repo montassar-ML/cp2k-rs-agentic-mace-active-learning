@@ -1,0 +1,5 @@
+rank,site,total_energy_eV,adsorption_energy_eV,scf_converged,geometry_optimized
+1,FCC,-52340.4362319042,-0.40697053090670465,True,False
+2,Top,-52340.397579687655,-0.36831831436401785,True,False
+3,HCP,-52340.390567614464,-0.3613062411733097,True,False
+4,Bridge,-52340.33690423145,-0.3076428581608468,True,False

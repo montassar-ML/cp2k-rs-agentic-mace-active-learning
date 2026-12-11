@@ -1,0 +1,29 @@
+============================================================
+H2 GEOMETRY OPTIMIZATION
+============================================================
+
+Software versions:
+{'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+
+Initial energy: -31.72614775228796
+Initial bond length: 0.7371660000000002
+Initial maximum force: 0.5098531711841082
+
+============================================================
+OPTIMIZATION RESULTS
+============================================================
+Initial energy: -31.7261477523 eV
+Final energy:   -31.7296549313 eV
+Energy change:  -0.0035071790 eV
+
+Initial bond: 0.73716600 A
+Final bond:   0.75115817 A
+
+Initial Fmax: 0.50985317 eV/A
+Final Fmax:   0.00092557 eV/A
+
+Optimization steps: 2
+Geometry converged: True
+Elapsed time: 23.77 seconds
+
+OPTIMIZATION COMPLETED SUCCESSFULLY

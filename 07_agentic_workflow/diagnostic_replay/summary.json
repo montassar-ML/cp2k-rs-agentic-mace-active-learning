@@ -1,0 +1,12 @@
+{
+    "workflow": "Rule-based computational decision controller",
+    "execution_mode": "historical_replay",
+    "scf_convergence_checked": true,
+    "physical_inconsistency_detected": true,
+    "corrective_strategy_selected": true,
+    "recovery_verified": true,
+    "new_DFT_calculations": 0,
+    "external_LLM_used": false,
+    "decision_count": 6,
+    "test_passed": true
+}

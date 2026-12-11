@@ -1,0 +1,43 @@
+============================================================
+Pt(111) FRESH-ENVIRONMENT OPTIMIZATION
+============================================================
+Software: {'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+MPI ranks: 16
+Fixed atoms: [0, 1, 2, 3, 4, 5, 6, 7]
+Mobile atoms: [8, 9, 10, 11, 12, 13, 14, 15]
+Evaluation 001 | E = -52324.1055026134 eV | Fmax = 0.39664870 eV/A
+Evaluation 002 | E = -52324.1144488146 eV | Fmax = 0.33325957 eV/A
+Evaluation 003 | E = -52324.1356323477 eV | Fmax = 0.22373275 eV/A
+Evaluation 004 | E = -52324.1403440088 eV | Fmax = 0.25440395 eV/A
+Evaluation 005 | E = -52324.1533398715 eV | Fmax = 0.24138122 eV/A
+Evaluation 006 | E = -52324.1612426366 eV | Fmax = 0.14277374 eV/A
+Evaluation 007 | E = -52324.1638590648 eV | Fmax = 0.05411056 eV/A
+Evaluation 008 | E = -52324.1644330044 eV | Fmax = 0.02846158 eV/A
+
+============================================================
+FINAL OPTIMIZATION RESULTS
+============================================================
+{
+    "system": "Pt111",
+    "mpi_ranks": 16,
+    "fresh_environment": true,
+    "initial_energy_eV": -52324.10550261341,
+    "final_energy_eV": -52324.16443300438,
+    "relaxation_energy_eV": -0.058930390965542756,
+    "final_mobile_fmax_eV_per_A": 0.028461576687794636,
+    "fixed_displacement_A": 0.0,
+    "geometry_converged": true,
+    "optimization_steps": 7,
+    "dft_evaluations": 8,
+    "elapsed_seconds": 146.90503011271358,
+    "versions": {
+        "cp2k_rs": "2026.2.0",
+        "worker": "2026.2.0+7e6c65c0",
+        "worker_variant": "v4",
+        "cp2k": "2026.2",
+        "cp2k_ref": "support/v2026.2",
+        "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+    }
+}
+
+OPTIMIZATION COMPLETED SUCCESSFULLY

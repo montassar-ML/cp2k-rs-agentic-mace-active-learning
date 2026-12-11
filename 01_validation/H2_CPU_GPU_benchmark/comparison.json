@@ -1,0 +1,64 @@
+{
+    "cpu": {
+        "backend": "cpu",
+        "versions": {
+            "cp2k_rs": "2026.2.0",
+            "worker": "2026.2.0+7e6c65c0",
+            "worker_variant": "v4",
+            "cp2k": "2026.2",
+            "cp2k_ref": "support/v2026.2",
+            "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+        },
+        "mpi_ranks": 4,
+        "energy_eV": -31.72965493129885,
+        "forces_eV_per_A": [
+            [
+                1.1058204420467005e-10,
+                1.1055548106107435e-10,
+                -0.0009254546233677754
+            ],
+            [
+                1.0370625596502045e-10,
+                1.0370651344029754e-10,
+                0.0009254546685773172
+            ]
+        ],
+        "maximum_force_eV_per_A": 0.0009254546685773288,
+        "elapsed_seconds": 9.45030184648931,
+        "bond_distance_A": 0.7511581600000001,
+        "visible_gpus": ""
+    },
+    "gpu": {
+        "backend": "cuda12",
+        "versions": {
+            "cp2k_rs": "2026.2.0",
+            "worker": "2026.2.0+7e6c65c0",
+            "worker_variant": "cuda",
+            "cp2k": "2026.2",
+            "cp2k_ref": "support/v2026.2",
+            "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+        },
+        "mpi_ranks": 4,
+        "energy_eV": -31.729654931298857,
+        "forces_eV_per_A": [
+            [
+                1.1064863105101904e-10,
+                1.1068208877812702e-10,
+                -0.0009254546234819553
+            ],
+            [
+                1.03642296920453e-10,
+                1.0360486260356237e-10,
+                0.0009254546684488649
+            ]
+        ],
+        "maximum_force_eV_per_A": 0.0009254546684488765,
+        "elapsed_seconds": 9.501316225156188,
+        "bond_distance_A": 0.7511581600000001,
+        "visible_gpus": "0"
+    },
+    "energy_difference_eV": 7.105427357601002e-15,
+    "force_difference_eV_per_A": 1.8303108805368256e-13,
+    "speedup": 0.9946308093049456,
+    "validated": true
+}

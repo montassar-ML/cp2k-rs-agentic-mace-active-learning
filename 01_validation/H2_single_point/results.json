@@ -1,0 +1,32 @@
+{
+    "system": "H2",
+    "method": "PBE",
+    "basis_set": "DZVP-MOLOPT-GTH",
+    "cutoff_Ry": 400.0,
+    "eps_scf": 1e-07,
+    "mpi_ranks": 4,
+    "energy_eV": -31.72614775228796,
+    "forces_eV_per_A": [
+        [
+            1.238649437703032e-10,
+            1.2388429756108745e-10,
+            0.5098531711841082
+        ],
+        [
+            1.172236107576554e-10,
+            1.1720782421256165e-10,
+            -0.5098531711276548
+        ]
+    ],
+    "maximum_force_eV_per_A": 0.5098531711841082,
+    "bond_distance_A": 0.7371660000000002,
+    "elapsed_seconds": 9.543398883193731,
+    "versions": {
+        "cp2k_rs": "2026.2.0",
+        "worker": "2026.2.0+7e6c65c0",
+        "worker_variant": "v4",
+        "cp2k": "2026.2",
+        "cp2k_ref": "support/v2026.2",
+        "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+    }
+}

@@ -1,0 +1,50 @@
+[
+    {
+        "evaluation": 1,
+        "energy_eV": -52324.10550261341,
+        "mobile_fmax_eV_per_A": 0.39664869633064287,
+        "scf_converged": true
+    },
+    {
+        "evaluation": 2,
+        "energy_eV": -52324.114448814566,
+        "mobile_fmax_eV_per_A": 0.3332595688450243,
+        "scf_converged": true
+    },
+    {
+        "evaluation": 3,
+        "energy_eV": -52324.135632347745,
+        "mobile_fmax_eV_per_A": 0.2237327455254254,
+        "scf_converged": true
+    },
+    {
+        "evaluation": 4,
+        "energy_eV": -52324.14034400875,
+        "mobile_fmax_eV_per_A": 0.2544039489537411,
+        "scf_converged": true
+    },
+    {
+        "evaluation": 5,
+        "energy_eV": -52324.153339871504,
+        "mobile_fmax_eV_per_A": 0.2413812236044149,
+        "scf_converged": true
+    },
+    {
+        "evaluation": 6,
+        "energy_eV": -52324.16124263658,
+        "mobile_fmax_eV_per_A": 0.1427737384464368,
+        "scf_converged": true
+    },
+    {
+        "evaluation": 7,
+        "energy_eV": -52324.16385906483,
+        "mobile_fmax_eV_per_A": 0.05411055569977477,
+        "scf_converged": true
+    },
+    {
+        "evaluation": 8,
+        "energy_eV": -52324.16443300438,
+        "mobile_fmax_eV_per_A": 0.028461576687794636,
+        "scf_converged": true
+    }
+]

@@ -1,0 +1,129 @@
+============================================================
+CP2K-rs ELECTRONIC STRUCTURE API TEST
+============================================================
+Software: {'cp2k_rs': '2026.2.0', 'worker': '2026.2.0+7e6c65c0', 'worker_variant': 'v4', 'cp2k': '2026.2', 'cp2k_ref': 'support/v2026.2', 'cp2k_commit': '67b5da876dd6a76b8b021d5a04d1c81ba79a4c50'}
+MPI ranks: 16
+
+AVAILABLE API METHODS
+get_nelectron: True
+get_eigenvalues: True
+get_occupation_numbers: True
+get_homo_lumo: True
+get_band_gap: True
+get_mulliken_charges: True
+get_hirshfeld_charges: True
+get_electron_density: True
+get_mo_coefficients: True
+get_overlap_matrix: True
+get_ks_matrix: True
+EXTRACTED: get_nelectron
+EXTRACTED: get_eigenvalues
+EXTRACTED: get_occupation_numbers
+EXTRACTED: get_homo_lumo
+EXTRACTED: get_band_gap
+EXTRACTED: get_mulliken_charges
+EXTRACTED: get_hirshfeld_charges
+EXTRACTED: get_overlap_matrix
+EXTRACTED: get_ks_matrix
+EXTRACTED: get_mo_coefficients
+EXTRACTED: get_electron_density
+
+============================================================
+FINAL ELECTRONIC STRUCTURE RESULTS
+============================================================
+{
+    "system": "H2",
+    "software": {
+        "cp2k_rs": "2026.2.0",
+        "worker": "2026.2.0+7e6c65c0",
+        "worker_variant": "v4",
+        "cp2k": "2026.2",
+        "cp2k_ref": "support/v2026.2",
+        "cp2k_commit": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50"
+    },
+    "mpi_ranks": 16,
+    "properties": {
+        "energy_eV": -31.72966471229998,
+        "electron_count": 2,
+        "eigenvalues_eV": [
+            -10.294991265051259,
+            1.997779150242339,
+            10.215520464945637,
+            10.215520464996125,
+            12.117261460683139
+        ],
+        "occupation_sum": 2.0,
+        "HOMO_eV": -10.294991265051259,
+        "LUMO_eV": 1.997779150242339,
+        "HOMO_index": 1,
+        "LUMO_index": 2,
+        "calculated_gap_eV": 12.292770415293598,
+        "API_gap_eV": 12.292770415293598,
+        "mulliken_charges": [
+            2.057687353840265e-12,
+            -2.05702122002549e-12
+        ],
+        "mulliken_charge_sum": 6.661338147750939e-16,
+        "hirshfeld_charges": [
+            7.908718907767565e-05,
+            7.908718948745896e-05
+        ],
+        "hirshfeld_charge_sum": 0.0001581743785651346,
+        "overlap_shape": [
+            10,
+            10
+        ],
+        "overlap_symmetry_error": 2.434875780853351e-15,
+        "overlap_min_eigenvalue": 0.015609230444495503,
+        "hamiltonian_shape": [
+            10,
+            10
+        ],
+        "hamiltonian_symmetry_error": 1.5126788710517758e-15,
+        "MO_coefficients_shape": [
+            10,
+            5
+        ],
+        "MO_orthonormality_error": 6.666679651039207e-16,
+        "eigenproblem_max_residual_Hartree": 5.22080559339777e-10,
+        "density_grid_shape": [
+            180,
+            180,
+            192
+        ],
+        "integrated_electron_density": 1.9999999999937057
+    },
+    "checks": {
+        "electron_count": true,
+        "occupation_sum": true,
+        "gap_consistency": true,
+        "mulliken_charge_conservation": true,
+        "hirshfeld_charge_conservation": true,
+        "overlap_symmetric": true,
+        "overlap_positive_definite": true,
+        "hamiltonian_symmetric": true,
+        "MO_orthonormality": true,
+        "generalized_eigenproblem": true,
+        "density_normalization": true,
+        "SCF_converged": true
+    },
+    "errors": {},
+    "elapsed_seconds": 6.504109460860491,
+    "all_checks_passed": true
+}
+
+VALIDATION SUMMARY
+electron_count: PASS
+occupation_sum: PASS
+gap_consistency: PASS
+mulliken_charge_conservation: PASS
+hirshfeld_charge_conservation: PASS
+overlap_symmetric: PASS
+overlap_positive_definite: PASS
+hamiltonian_symmetric: PASS
+MO_orthonormality: PASS
+generalized_eigenproblem: PASS
+density_normalization: PASS
+SCF_converged: PASS
+
+All checks passed: True
